@@ -1,0 +1,23 @@
+<supports-screens android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true" android:anyDensity="true" />
+	   <compatible-screens>
+		 <!-- all small size screens -->
+		 <screen android:screenSize="small" android:screenDensity="ldpi" />
+		 <screen android:screenSize="small" android:screenDensity="mdpi" />
+		 <screen android:screenSize="small" android:screenDensity="hdpi" />
+		 <screen android:screenSize="small" android:screenDensity="xhdpi" />
+		 <!-- all small size screens -->
+		 <screen android:screenSize="normal" android:screenDensity="ldpi" />
+		 <screen android:screenSize="normal" android:screenDensity="mdpi" />
+		 <screen android:screenSize="normal" android:screenDensity="hdpi" />
+		 <screen android:screenSize="normal" android:screenDensity="xhdpi" />
+		 <!-- all small size screens -->
+		 <screen android:screenSize="large" android:screenDensity="ldpi" />
+		 <screen android:screenSize="large" android:screenDensity="mdpi" />
+		 <screen android:screenSize="large" android:screenDensity="hdpi" />
+		 <screen android:screenSize="large" android:screenDensity="xhdpi" />
+		 <!-- all normal size screens -->
+		 <screen android:screenSize="xlarge" android:screenDensity="ldpi" />
+		 <screen android:screenSize="xlarge" android:screenDensity="mdpi" />
+		 <screen android:screenSize="xlarge" android:screenDensity="hdpi" />
+		 <screen android:screenSize="xlarge" android:screenDensity="xhdpi" />
+   </compatible-screens>

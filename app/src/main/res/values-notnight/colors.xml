@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0ab4ff</color>
+    <color name="colorPrimaryDark">#162ec7</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorGray">#e4e4e4</color>
+    <color name="colorSearchText">#162ec7</color>
+    <color name="colorSearchTextHint">#e4e4e4</color>
+
+    <color name="about_background_color">#00000000</color>
+    <color name="about_description_text_color">#000000</color>
+    <color name="about_separator_color">#000000</color>
+    <color name="about_text_color">#000000</color>
+    <color name="about_item_text_color">#000000</color>
+</resources>

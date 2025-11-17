@@ -12,11 +12,12 @@ Features
 
 Screenshots
 
-Add image files to docs/screenshots and they will render below.
+Screenshots are located in docs/screenshots/.
 
 ![Home](docs/screenshots/home.png)
-![Word Detail](docs/screenshots/word-detail.png)
+![Words](docs/screenshots/word.png)
 ![History](docs/screenshots/history.png)
+![About](docs/screenshots/aboutus.png)
 
 Download
 
