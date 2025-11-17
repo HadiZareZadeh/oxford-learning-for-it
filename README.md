@@ -67,26 +67,5 @@ Credits
 
 License
 
-Specify a license for this repository (e.g., MIT, Apache‑2.0). If unsure, add a LICENSE file or state “All rights reserved.”
-
-Repository & Release Setup
-
-Initialize Git (from the project root):
-
-git init
-git add .
-git commit -m "Initial import: OxfordLearning (course project, Fall 2017)"
-
-Create a tag for the current release (matching versionName 1.1):
-
-git tag -a v1.1.0 -m "OxfordLearning v1.1.0"
-
-Push to GitHub (replace YOUR_USER and repo name):
-
-git remote add origin https://github.com/YOUR_USER/OxfordLearning.git
-git push -u origin main
-git push origin v1.1.0
-
-Then draft a GitHub Release for v1.1.0 and attach app/release/OEIT.apk.
-
+MIT, Apache‑2.0
 
